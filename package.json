@@ -1,0 +1,47 @@
+{
+  "name": "harsh-traders",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "ng serve",
+    "build": "tsx scripts/configure.ts && npm run seo && ng build && tsx scripts/finalize-build.ts",
+    "seo": "tsx scripts/generate-seo.ts",
+    "test": "ng test --watch=false",
+    "lint": "eslint src scripts tests",
+    "format": "prettier --write src docs scripts tests *.json *.md",
+    "test:e2e": "playwright test",
+    "check:launch": "tsx scripts/check-launch.ts"
+  },
+  "engines": {
+    "node": "^22.22.3 || ^24.15.0 || >=26"
+  },
+  "dependencies": {
+    "@angular/common": "22.3.2",
+    "@angular/compiler": "22.3.2",
+    "@angular/core": "22.3.2",
+    "@angular/forms": "22.3.2",
+    "@angular/platform-browser": "22.3.2",
+    "@angular/platform-server": "22.3.2",
+    "@angular/router": "22.3.2",
+    "@angular/ssr": "22.3.0",
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@fontsource-variable/noto-sans-devanagari": "^5.3.2",
+    "rxjs": "~7.8.2",
+    "tslib": "^2.8.1"
+  },
+  "devDependencies": {
+    "@angular/build": "22.3.0",
+    "@angular/cli": "22.3.0",
+    "@angular/compiler-cli": "22.3.2",
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^22.0.0",
+    "angular-eslint": "^22.0.0",
+    "eslint": "^9.0.0",
+    "jsdom": "^27.0.0",
+    "prettier": "^3.7.0",
+    "tsx": "^4.20.0",
+    "typescript": "~6.0.0",
+    "typescript-eslint": "^8.0.0",
+    "vitest": "^4.0.8"
+  }
+}
